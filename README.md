@@ -21,3 +21,11 @@ The updated `index.html` includes signature drawing and preview. Due to the embe
 
 ## File
 - `index.html` — the complete app
+
+## Password
+The live site asks for a shared password (`netlify/edge-functions/password.js`). Netlify checks it before sending the form.
+
+- Set or change it in Netlify: **Project configuration > Environment variables > `FORM_PASSWORD`**, then redeploy.
+- Changing it signs everyone out. Otherwise people stay signed in for 12 hours.
+- If it is not set, the form stays closed.
+- Never put the password in this repository. It is public.
